@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Mark, Arrow } from './Icons';
+import { AppLink } from './Tracking';
 
 export const APP_URL = 'https://app.settle-up.thevibecoder.co.in';
 
@@ -18,7 +19,7 @@ export function Header() {
           <Link href="/privacy-policy">Privacy</Link>
           <Link href="/terms">Terms</Link>
         </nav>
-        <a className="btn btn-sm" href={APP_URL}>Open web app</a>
+        <AppLink className="btn btn-sm" href={APP_URL}>Open web app</AppLink>
       </div>
     </header>
   );
@@ -37,7 +38,7 @@ export function Footer() {
             <h2 className="label">Product</h2>
             <Link href="/#features">Features</Link>
             <Link href="/#how">How it works</Link>
-            <a href={APP_URL}>Open web app <Arrow size={14} /></a>
+            <AppLink href={APP_URL}>Open web app <Arrow size={14} /></AppLink>
           </div>
           <div>
             <h2 className="label">Legal</h2>

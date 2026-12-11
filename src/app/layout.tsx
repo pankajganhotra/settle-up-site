@@ -1,3 +1,5 @@
+import { Analytics } from '@vercel/analytics/next';
+import { VisitCounter } from '@/components/Tracking';
 import type { Metadata, Viewport } from 'next';
 import { DM_Sans } from 'next/font/google';
 import './globals.css';
@@ -18,6 +20,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <noscript><style>{'.rv{opacity:1!important;transform:none!important}'}</style></noscript>
         <a className="skip" href="#main">Skip to content</a>
         {children}
+        <Analytics />
+        <VisitCounter />
       </body>
     </html>
   );

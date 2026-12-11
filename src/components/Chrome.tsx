@@ -46,7 +46,7 @@ export function Footer() {
           </div>
           <div>
             <h2 className="label">Support</h2>
-            <a href="mailto:support@settleup.co.in">support@settleup.co.in</a>
+            <a href="mailto:support@thevibecoder.co.in">support@thevibecoder.co.in</a>
           </div>
         </nav>
       </div>

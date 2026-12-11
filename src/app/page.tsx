@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { Header, Footer, APP_URL } from '@/components/Chrome';
+import { AppLink } from '@/components/Tracking';
 import { Reveal, Amount } from '@/components/Motion';
 import * as I from '@/components/Icons';
 
@@ -48,7 +49,7 @@ export default function Home() {
             <h1>Less stress when sharing expenses with <em>anyone.</em></h1>
             <p className="lead">Keep track of shared expenses and balances with housemates, trips, groups, friends and family. Settle up in seconds.</p>
             <div className="ctas">
-              <a className="btn" href={APP_URL}>Open web app <I.Arrow size={18} /></a>
+              <AppLink className="btn" href={APP_URL}>Open web app <I.Arrow size={18} /></AppLink>
               <span className="btn btn-ghost" role="note"><I.Android size={18} />Google Play (closed test)</span>
             </div>
             <p className="fine">Free to use. No credit card required.</p>
@@ -165,7 +166,7 @@ export default function Home() {
           <Reveal className="wrap center">
             <h2>Ready to stop stressing about shared expenses?</h2>
             <p className="body sub">Free for everyone. No subscription, no hidden fees.</p>
-            <div className="ctas"><a className="btn" href={APP_URL}>Open web app <I.Arrow size={18} /></a></div>
+            <div className="ctas"><AppLink className="btn" href={APP_URL}>Open web app <I.Arrow size={18} /></AppLink></div>
           </Reveal>
         </section>
       </main>
